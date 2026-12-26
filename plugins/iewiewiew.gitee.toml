@@ -1,0 +1,6 @@
+repository = "https://github.com/iewiewiew/extensions"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/iewiewiew/extensions/releases/download/openidea-gitee-v0.1.0/iewiewiew.gitee-0.1.0.oiplugin"
+sha256 = "cf4805d2a2323856115af9225cdbbefa4976dd811afe9b8e36c6be227a5e5b87"
